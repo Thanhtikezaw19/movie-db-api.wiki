@@ -1,7 +1,7 @@
 Welcome to the movie-db-api wiki!
 # Firstly
 to register We need to run
- _php artisan passport:client --personal_
+ ```_php artisan passport:client --personal_```
 I don't know why. I guess It can be some configuration error. I'm finding the solution and I still don't know about that.
 
 # For the OAuth with passport
