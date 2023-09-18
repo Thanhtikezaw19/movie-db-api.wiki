@@ -1,4 +1,9 @@
 Welcome to the movie-db-api wiki!
+# Seeder 
+seed the movie Table and Comment table with the seeder 
+```php artisan db:seed --class=MovieTableSeeder```
+
+
 # Firstly
 to register We need to run
  ```_php artisan passport:client --personal_```
